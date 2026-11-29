@@ -11,7 +11,7 @@ Toronto, Canada · Crowe Audit KZ · Open to AI engineering opportunities
 
 I’m Denis. I build software around the parts of a problem that need a language model. At Whoock, I put an OpenAI integration behind a production API and validated its responses before the app used them. In my own projects, I build local agents that can pause when the evidence for a decision runs out.
 
-[Selected projects](#intelligence-systems) · [Agent architecture](#agentic-architecture) · [Contact on LinkedIn](https://www.linkedin.com/in/denis-petruk/)
+[Selected projects](#user-content-intelligence-systems) · [Agent architecture](#user-content-agentic-architecture) · [Contact on LinkedIn](https://www.linkedin.com/in/denis-petruk/)
 
 ## Intelligence systems
 
