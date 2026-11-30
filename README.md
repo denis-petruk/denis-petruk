@@ -15,7 +15,7 @@ I’m Denis. I build software around the parts of a problem that need a language
 
 ## Intelligence systems
 
-### Autonomous Job Intelligence
+### WorkCopilot
 Job postings often list several ways to meet a requirement. I built a local workflow that extracts those alternatives, compares them with a candidate’s profile, and flags unresolved qualifications for review. It ranks supporting experience before drafting a résumé, then checks the draft for unsupported skills and numbers.
 
 **Python · LangGraph · Ollama · Pydantic** | Local project
