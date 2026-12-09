@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/hero-mobile.webp">
-  <img src="./assets/hero-banner.webp" width="100%" alt="Denis Petruk, full-stack developer">
+  <img src="./assets/hero-banner.webp" width="100%" alt="Denis Petruk — Applied AI Engineering">
 </picture>
 
 # Hi, I’m Denis
 
-I’m a software engineer in Toronto. At Crowe Audit, I build document workflows with the auditors who use them. On my own time I’m building WorkCopilot, where I can turn a question like “did the retry actually help?” into a test anyone can run.
+I’m an applied AI engineer in Toronto. At Crowe Audit, I build document workflows with the auditors who use them. On my own time I’m building WorkCopilot, where I can turn a question like “did the retry actually help?” into a test anyone can run.
 
 ## WorkCopilot
 
@@ -23,12 +23,18 @@ I’m building an iOS strength-training and nutrition journal, currently in Test
 
 ## Other work
 
-- **MindClick** taught me to look past overall accuracy. My PyTorch sequence classifier scored about 95% overall in the project evaluation, yet caught only about six in ten burnout-risk examples.
+- **MindClick** was an early research prototype. As a co-founder, I trained a PyTorch LSTM on behavioral sequences and looked closely at recall to understand which examples it missed.
 - **Admitted** matches student profiles to program requirements. I built the Pandas pipeline and a weighted score that explains how each factor contributed to a recommendation.
 - **Semantic Router** is a small Python example that routes a question to an algorithms, design, or general prompt while preserving the original wording. [Read the implementation](https://github.com/denis-petruk/langchain-semantic-router/blob/main/main.py)
 
+## What I’m exploring
+
+I’m designing **PolicyLens**, a way to test whether a search system cites the right version of a policy. I plan to compare keyword and semantic retrieval on the same questions and check when the system should decline to answer. Implementation and evaluation are still ahead.
+
 ## Experience and contact
 
-At **Crowe Audit KZ**, I built three workflows used by roughly 160 people handling about 300 documents a month. Across that work, processing time fell 58% and inference costs fell 39%. Earlier, at **Whoock**, I built Python services on Azure and handled response validation, retries, and logging at the API boundary.
+At **Crowe Audit**, my work as a full-stack developer intern includes document extraction and audit sampling. I compare extraction approaches, validate structured results in Python, and route exceptions back to auditors for review. My stack for this work includes AWS Textract, Vertex AI, Gemini, and Pydantic.
 
-I’m open to backend and forward-deployed engineering roles in Canada. [Find me on LinkedIn](https://www.linkedin.com/in/denis-petruk/)
+At **Whoock**, I built Azure-hosted Python services for a website generation product. I worked on splitting a request into files, validating the responses, and retrying failed steps before assembling the site.
+
+I’m open to applied AI, backend, and forward-deployed engineering roles in Canada. [Find me on LinkedIn](https://www.linkedin.com/in/denis-petruk/)
