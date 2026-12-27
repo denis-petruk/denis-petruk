@@ -1,35 +1,51 @@
 <img src="./assets/header.gif" width="100%" alt="A three-headed paper-cut dragon in black, bone and red">
 
-# Former CTO. Former AI founder. I’m 21.
+# I’m Denis, an AI engineer in Toronto
 
-Applying for jobs is a full-time job. I built an AI to do mine.
+I build AI that does the work your team hates. At Crowe Audit I build it for auditors, and on my own I build the two projects below.
 
-At Crowe Audit I build AI tools that auditors use. On my own I build WorkCopilot, the agent that does the applying, and MuscleCuties, an iOS app with its backend on AWS. I live in Toronto.
+<br>
 
-## WorkCopilot
+<a href="https://github.com/denis-petruk/WorkCopilot"><img src="./assets/workcopilot.png" width="100%" alt="WorkCopilot. It applies for jobs for me."></a>
 
-WorkCopilot searches public job boards, writes a one-page résumé and a cover letter from facts I confirmed, and fills in the application form in Chrome. It stops twice for me: once to read the documents and once before Submit.
+**Applying for jobs is a full-time job. I built an AI to do mine.**
 
-The part I like most is how little the model gets to decide. Each run is a LangGraph graph with fixed steps, so code picks what happens next and every model call has one small job. Names, emails and phone numbers are masked before a request leaves my computer.
+It searches the boards, picks the ones that fit, writes the résumé and the letter, and fills in the form. I read everything and press Submit, or I tick two switches and it goes on without me.
 
-[Explore WorkCopilot](https://github.com/denis-petruk/WorkCopilot)
+The hard part is trust. A model can easily give me a skill I don’t have, so code decides every step, each model call has one small job, and any claim my real experience doesn’t back up gets dropped. My name, email and phone stay out of the model requests.
 
-## MuscleCuties
+Python, LangGraph, Pydantic, SQLite · **[See the code](https://github.com/denis-petruk/WorkCopilot)** · [Why I mask personal data](https://github.com/denis-petruk/WorkCopilot#why-i-mask-personal-data)
 
-I’m building an iOS strength-training and nutrition journal, currently in TestFlight. The public repo contains the ASP.NET Core backend, PostgreSQL storage, tests, and bilingual website. One detail I like is how the food diary handles a lost connection. If the phone retries a meal copy after the database has saved it, the backend returns the original result. Breakfast only shows up once.
+<br>
 
-[Explore MuscleCuties](https://github.com/denis-petruk/MuscleCuties) · [Read the retry handling](https://github.com/denis-petruk/MuscleCuties/blob/main/src/MuscleCuties.Infrastructure.PostgreSql/Persistence/PostgresIdempotencyExecutor.cs)
+<a href="https://github.com/denis-petruk/MuscleCuties"><img src="./assets/musclecuties.png" width="100%" alt="MuscleCuties. A fitness app for iPhone."></a>
 
-## Other work
+**I built the women in my family their own fitness app.**
 
-- **MindClick** was an early research prototype. As a co-founder, I trained a PyTorch LSTM on behavioral sequences and looked closely at recall to understand which examples it missed.
-- **Admitted** matches student profiles to program requirements. I was its CTO and built the Pandas pipeline and a weighted score that explains how each factor contributed to a recommendation.
-- **Semantic Router** is a small Python example that routes a question to an algorithms, design, or general prompt while preserving the original wording. [Read the implementation](https://github.com/denis-petruk/langchain-semantic-router/blob/main/main.py)
+Training, food and cycle in one place, now in TestFlight. I wrote all of it in C#: the app, the API, the database and the cloud under it.
 
-## Experience and contact
+My favourite part is one you never see. If the phone copies a meal, loses the connection and tries again, the backend returns the first result, so breakfast only shows up once.
 
-At **Crowe Audit**, my work as a full-stack developer intern includes document extraction and audit sampling. I compare extraction approaches, validate structured results in Python, and route exceptions back to auditors for review. My stack for this work includes AWS Textract, Vertex AI, Gemini, and Pydantic.
+C#, .NET MAUI, PostgreSQL, AWS Lambda · **[See the code](https://github.com/denis-petruk/MuscleCuties)** · [How the retry works](https://github.com/denis-petruk/MuscleCuties/blob/main/src/MuscleCuties.Infrastructure.PostgreSql/Persistence/PostgresIdempotencyExecutor.cs)
 
-At **Whoock**, I built Azure-hosted Python services for a website generation product. I worked on splitting a request into files, validating the responses, and retrying failed steps before assembling the site.
+<br>
 
-I’m open to applied AI, backend, and forward-deployed engineering roles in Canada. [Find me on LinkedIn](https://www.linkedin.com/in/denis-petruk/)
+## Experience
+
+**Crowe Audit**, full-stack developer, 2025 to now<br>
+I bring AI into the work of auditors. It reads their documents, checks its own answers and sends the unclear ones back to a person. Processing takes 58% less time and the models cost 39% less to run.
+
+**MindClick**, machine learning, 2024 to 2025<br>
+I burned out as a developer, so I tried to catch it early for other people. I trained a PyTorch model on how someone types, moves and works.
+
+**Whoock**, back-end developer, 2022 to 2023<br>
+You typed what you wanted and got a whole website. My Python services split the request into files, checked every answer and retried what failed.
+
+**Admitted**, data and recommendations, 2021 to 2023<br>
+It matched students with universities. I built the data pipeline and a score that explains every match.
+
+## Contact
+
+I’m looking for an applied AI, Gen AI or forward-deployed engineering role, anywhere in Canada.
+
+So, what does your team still do by hand? **[Tell me on LinkedIn](https://www.linkedin.com/in/denis-petruk/)**
